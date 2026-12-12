@@ -2,7 +2,7 @@
 
 set -eu
 
-MODEL="/home/lab/exploitation/netplan/modele/dhcp/dhcp-model.yaml"
+MODEL="../modele/dhcp/dhcp-model.yaml"
 DEST_DIR="/etc/netplan"
 
 usage() {

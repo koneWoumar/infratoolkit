@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-MODEL="/home/lab/exploitation/netplan/modele/static/host-only.yaml"
+MODEL="../modele/static/host-only.yaml"
 DEST_DIR="/etc/netplan"
 
 usage() {
